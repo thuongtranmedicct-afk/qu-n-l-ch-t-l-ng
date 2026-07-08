@@ -1,0 +1,6 @@
+{
+  "name": "Quản Lý Chất Lượng",
+  "description": "Hệ thống Quản Lý Chất Lượng - Tác giả: Trần Quốc Thưởng. Ứng dụng tự đánh giá và báo cáo chất lượng bệnh viện theo Bộ tiêu chí Bộ Y tế, hỗ trợ đồng bộ Google Sheets, phân quyền khoa phòng, nhắc nhở thời hạn và xuất báo cáo PDF/Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

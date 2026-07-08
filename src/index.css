@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Global overrides to ensure white background and blue text layout */
+html, body, #root {
+  background-color: #ffffff !important;
+  color: #1e3a8a !important; /* text-blue-900 */
+  font-family: "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif !important;
+}
+
+/* Override background classes to be pure white or very light blue */
+.bg-slate-50\/50, 
+.bg-gray-50\/50, 
+.bg-slate-50, 
+.bg-gray-50,
+.bg-slate-100\/40,
+.bg-slate-50\/40,
+.bg-slate-50\/20,
+.bg-slate-100\/50,
+.bg-gray-50\/80,
+.bg-gray-50\/20 {
+  background-color: #ffffff !important;
+}
+
+.bg-white {
+  background-color: #ffffff !important;
+}
+
+.bg-slate-100, 
+.bg-gray-100,
+.bg-slate-50 {
+  background-color: #f0f7ff !important; /* very soft sky-blue tint */
+}
+
+/* Text color overrides to shades of beautiful medical blue */
+.text-gray-900, 
+.text-slate-800, 
+.text-slate-900, 
+.text-gray-800,
+.text-slate-700,
+.text-gray-700 {
+  color: #1e3a8a !important; /* Deep Blue-900 */
+}
+
+.text-gray-600, 
+.text-slate-600, 
+.text-gray-500, 
+.text-slate-500 {
+  color: #2563eb !important; /* Classic Blue-600 */
+}
+
+.text-gray-400, 
+.text-slate-400 {
+  color: #60a5fa !important; /* Soft Blue-400 */
+}
+
+/* Custom indicator color overrides */
+.text-emerald-700,
+.text-emerald-800,
+.text-emerald-600 {
+  color: #1d4ed8 !important; /* Medical blue-700 instead of green */
+}
+
+.text-amber-600,
+.text-amber-700 {
+  color: #2563eb !important; /* blue */
+}
+
+/* Border overrides to soft light blue for premium hospital look */
+.border-gray-100, 
+.border-slate-100, 
+.border-slate-200, 
+.border-gray-200 {
+  border-color: #eff6ff !important; /* blue-50 */
+}
+
+/* Custom cards border focus */
+.border-blue-300,
+.border-emerald-200,
+.border-blue-200,
+.border-emerald-100 {
+  border-color: #93c5fd !important; /* blue-300 */
+}
+
+/* Buttons and dynamic indicators */
+.bg-emerald-50, 
+.bg-emerald-50\/20, 
+.bg-emerald-50\/40, 
+.bg-emerald-50\/50,
+.bg-emerald-50\/15 {
+  background-color: #eff6ff !important; /* very light blue */
+}
+
+.bg-emerald-600 {
+  background-color: #2563eb !important; /* blue-600 */
+}
+
+.bg-emerald-700 {
+  background-color: #1d4ed8 !important; /* blue-700 */
+}
+
+/* Progress bar, circular indicator and icons alignment */
+svg circle[stroke="#2563eb"],
+svg circle[stroke="#10b981"] {
+  stroke: #2563eb !important;
+}
+
+svg circle[stroke="#f1f5f9"] {
+  stroke: #eff6ff !important;
+}
